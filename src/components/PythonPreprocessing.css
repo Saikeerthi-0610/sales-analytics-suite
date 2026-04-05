@@ -1,0 +1,89 @@
+.python-preprocessing {
+  padding: 24px;
+  min-height: calc(100vh - 100px);
+}
+
+.code-editor {
+  background: rgba(30, 41, 59, 0.95);
+  backdrop-filter: blur(20px);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.code-editor:hover {
+  box-shadow: 0 16px 64px rgba(0, 0, 0, 0.5);
+  transform: translateY(-4px);
+}
+
+.editor-header {
+  background: #0f172a;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border-bottom: 1px solid #334155;
+}
+
+.editor-controls {
+  display: flex;
+  gap: 8px;
+}
+
+.control-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.control-dot.red {
+  background: #ef4444;
+}
+
+.control-dot.yellow {
+  background: #f59e0b;
+}
+
+.control-dot.green {
+  background: #10b981;
+}
+
+.editor-filename {
+  font-size: 13px;
+  color: #94a3b8;
+  font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+}
+
+.editor-content {
+  background: #1e293b;
+  max-height: calc(100vh - 200px);
+  overflow-y: auto;
+}
+
+.editor-content::-webkit-scrollbar {
+  width: 10px;
+}
+
+.editor-content::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+.editor-content::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 5px;
+}
+
+.editor-content::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+/* Syntax highlighting customization */
+.editor-content pre {
+  font-family: 'Monaco', 'Menlo', 'Courier New', monospace !important;
+}
+
+.editor-content code {
+  text-shadow: none !important;
+}
